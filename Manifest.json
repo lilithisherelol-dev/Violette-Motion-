@@ -1,13 +1,13 @@
 {
   "name": "Violette Motion",
   "short_name": "Violette",
-  "description": "Your little world of animation. Made with love <3",
+  "description": "Your little world of animation.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#B99AEF",
   "background_color": "#F1E9FC",
+  "theme_color": "#B99AEF",
   "icons": [
     {
       "src": "./icons/icon-192.png",
@@ -20,18 +20,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "./icons/icon-maskable-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "./icons/icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
